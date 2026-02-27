@@ -1,0 +1,27 @@
+# Maven build outputs
+target/
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Compiled Java
+*.class
+*.classpath
+
+# Lock files
+.LCKpom.xml
+
+# Environment
+.env
+.env.local
